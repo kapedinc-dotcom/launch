@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 228 33% 96%;
+    --foreground: 228 25% 8%;
+    --card: 0 0% 100%;
+    --card-foreground: 228 25% 8%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 228 25% 8%;
+    --primary: 232 68% 52%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 228 25% 97%;
+    --secondary-foreground: 228 25% 8%;
+    --muted: 228 20% 93%;
+    --muted-foreground: 228 10% 52%;
+    --accent: 232 68% 52%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 4 72% 58%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 228 18% 90%;
+    --input: 0 0% 100%;
+    --ring: 232 68% 52%;
+    --radius: 0.75rem;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 228 25% 8%;
+    --sidebar-primary: 232 68% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 228 25% 96%;
+    --sidebar-accent-foreground: 228 25% 8%;
+    --sidebar-border: 228 18% 91%;
+    --sidebar-ring: 232 68% 52%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 700;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+  }
+}
+
+@layer utilities {
+  .card-shadow {
+    box-shadow: 0 1px 3px rgba(30, 38, 80, 0.06), 0 4px 12px rgba(30, 38, 80, 0.05);
+  }
+  .card-shadow-md {
+    box-shadow: 0 2px 8px rgba(30, 38, 80, 0.08), 0 12px 32px rgba(30, 38, 80, 0.06);
+  }
+  .card-shadow-lg {
+    box-shadow: 0 8px 24px rgba(30, 38, 80, 0.12), 0 24px 64px rgba(30, 38, 80, 0.08);
+  }
+  .status-listed {
+    background: hsl(152 55% 90%);
+    color: hsl(152 65% 25%);
+  }
+  .status-pending {
+    background: hsl(232 60% 92%);
+    color: hsl(232 68% 38%);
+  }
+  .status-submitted {
+    background: hsl(210 80% 92%);
+    color: hsl(210 80% 30%);
+  }
+  .status-rejected {
+    background: hsl(4 72% 92%);
+    color: hsl(4 72% 38%);
+  }
+  .status-not_submitted {
+    background: hsl(228 20% 92%);
+    color: hsl(228 10% 48%);
+  }
+  /* Legacy brutalist classes - kept for compatibility but neutralized */
+  .brutal-shadow { box-shadow: 0 2px 8px rgba(30,38,80,0.08); }
+  .brutal-shadow-sm { box-shadow: 0 1px 4px rgba(30,38,80,0.06); }
+  .brutal-shadow-yellow { box-shadow: 0 2px 8px rgba(30,38,80,0.08); }
+  .brutal-card {
+    border: 1px solid hsl(228 18% 90%);
+    box-shadow: 0 1px 3px rgba(30, 38, 80, 0.06), 0 4px 12px rgba(30, 38, 80, 0.05);
+    border-radius: 12px;
+  }
+  .brutal-card:hover {
+    box-shadow: 0 4px 16px rgba(30, 38, 80, 0.1), 0 8px 32px rgba(30, 38, 80, 0.06);
+    transform: translateY(-1px);
+  }
+  .brutal-input {
+    border: 1px solid hsl(228 18% 88%);
+    background: white;
+    border-radius: 8px;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  .brutal-input:focus {
+    outline: none;
+    border-color: hsl(232 68% 52%);
+    box-shadow: 0 0 0 3px hsl(232 68% 52% / 0.15);
+  }
+  .brutal-btn-yellow {
+    background: hsl(232 68% 52%);
+    color: white;
+    border: none;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(30,38,80,0.15);
+    border-radius: 8px;
+    transition: all 0.15s;
+  }
+  .brutal-btn-yellow:hover {
+    background: hsl(232 68% 45%);
+    box-shadow: 0 4px 16px rgba(30,38,80,0.2);
+    transform: translateY(-1px);
+  }
+  .brutal-btn-blue {
+    background: hsl(232 68% 52%);
+    color: white;
+    border: none;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(30,38,80,0.15);
+    border-radius: 8px;
+  }
+  .brutal-btn-blue:hover {
+    background: hsl(232 68% 45%);
+    box-shadow: 0 4px 16px rgba(30,38,80,0.2);
+    transform: translateY(-1px);
+  }
+}
